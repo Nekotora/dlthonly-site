@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Hello World!</title>
+</head>
+
+<body>
+    <div class="bottom">
+        <h1>DLTHO<span>.com</span></h1>
+        <div class="about">
+            <p>网站正在维护中，请稍候再访问。</p>
+
+            <!-- <p>Hosted by <a href="http://flag.moe/">Nekotora</a></p> -->
+            <p class="ss">东方风海例祭 - 大连东方ProjectOnly - 大连THO网站 · <a style="text-decoration: none;" href="https://beian.miit.gov.cn/">辽ICP备17001495号-3</a></p>
+        </div>
+    </div>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        
+        body {
+            background-color: #212121;
+            color: #fff;
+            line-height: 1.6;
+            font-size: 40px;
+            font-family: "Microsoft YaHei";
+            font-family: Ubuntu, "Helvetica Neue", Helvetica, "Nimbus Sans L", "Open Sans", "Roboto", "Segoe WP", "Segoe UI", arial, "Liberation Sans", freesans, clean, "Hiragino Sans GB", "Noto Sans CJK SC", "Source Han Sans CN", "Noto Sans CJK TC", "Source Han Sans TW", "Noto Sans CJK JP", "Source Han Sans JP", "Noto Sans CJK", "Source Han Sans", "Microsoft YaHei UI", "Microsoft YaHei", DengXian, "Wenquanyi Micro Hei", "ST Heiti", "Droid Sans Fallback", "Microsoft JhengHei", SimSun, sans-serif;
+        }
+        
+        a {
+            color: #fff;
+        }
+        
+        .bottom {
+            position: absolute;
+            bottom: 5%;
+            left: 5%;
+        }
+        
+        h1 {
+            opacity: 1;
+            font-weight: lighter;
+            font-size: 2em;
+        }
+        
+        h1 span {
+            color: #66ccff;
+        }
+        
+        p {
+            opacity: .7;
+            font-weight: lighter;
+        }
+        
+        .about p {
+            font-size: .6em;
+        }
+        
+        .help {
+            transition: .3s all ease-out;
+            max-height: 0;
+            overflow: hidden;
+            font-size: .7em;
+        }
+        
+        .help.active {
+            padding: 10px 0;
+            max-height: 200px;
+        }
+        
+        p.ss {
+            margin-top: 30px;
+            font-size: 13px;
+            opacity: .2;
+        }
+        
+        @media screen and (max-width:700px) {
+            body {
+                font-size: 30px;
+            }
+            h1 {
+                padding: 10px 0;
+            }
+        }
+    </style>
+    <script>
+        function getHelp() {
+            document.getElementById('help').classList.add("active");
+        }
+    </script>
+    <script type="text/javascript" src="https://tajs.qq.com/stats?sId=63359525" charset="UTF-8"></script>
+</body>
+
+</html>
